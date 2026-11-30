@@ -1,0 +1,703 @@
+RODRIGO JUÁREZ — PORTFOLIO
+Public copy for review | November 27, 2026
+Based on content master version 0.114.
+
+======================================================================
+PAGE 1 — HOME
+======================================================================
+
+Work | CV | About | Teaching | Contact
+
+Rodrigo Juárez
+
+UX Research Lead
+
+UX research for product decisions.
+
+I conduct UX research and lead research teams. I've also worked in
+software engineering and product management, and I teach quantitative
+product evaluation at Universidad ICESI.
+
+Open to full-time opportunities in UX.
+
+- View selected work.
+- View CV.
+
+Selected work
+
+OnDemand operations — Walmart
+I led field research in eight stores and mapped how Bodega Aurrera and
+Supercenter handled orders. The work informed recommendations for a
+common operating model and migration to Walmart's native tools.
+Focus: field research and service design.
+Read case study.
+
+Learning and play in EdTech — Sperientia
+My research examined how students experienced play and learning.
+The client implemented our gamification recommendations. In a separate
+study, I co-led research to prioritize unmet needs.
+Focus: usability research and opportunity prioritization.
+Read case study.
+
+Channel Manager — City Express
+I developed integrations with four additional online travel agencies.
+Later, as a product manager, I led an architecture redesign with IT
+that supported new distribution channels and hourly bookings.
+Focus: software engineering and product management.
+Read case study.
+
+Delivery driver onboarding — Walmart
+I led the research team and proposed a competitive benchmark.
+We developed a two-phase onboarding proposal approved by Product in Mexico.
+Focus: competitive benchmarking and onboarding requirements.
+Read case study.
+
+Additional studies
+
+Post-purchase communications — Walmart
+I oversaw content usability testing. Product and CRM implemented a
+simpler journey with 20 potential emails, down from 37.
+Read study.
+
+E-commerce navigation — Walmart
+As research lead, I oversaw an A/B usability study comparing existing
+navigation with a store-inspired proposal. The design went to production.
+Read study.
+
+About me
+
+I'm a curious person, and that has shaped many of the choices I've
+made in my career. Sometimes I followed that curiosity deliberately.
+Other times, I only saw the connection looking back.
+
+In my first UX project, I wanted to understand Alzheimer's disease
+and how we could improve life at home for people living with it.
+I pursued a master's at CICESE to learn more about doing research.
+
+At City Express, I wanted to apply what I'd learned to a commercial
+product. I worked as a developer and later in product management.
+Sperientia was my way back to research and a chance to learn about
+different industries.
+
+I joined Walmart to learn about retail and explore how research
+could improve the services people use. I later led researchers
+before taking responsibility for a full UX team.
+
+When I'm not doing research, I like reading about random things,
+spending time with my wife and my dogs, doing CrossFit, going to
+the beach, and hanging out with friends.
+
+Continuing education
+
+Market Research and Competitive Analysis
+Microsoft · Coursera · In progress
+Link: https://www.coursera.org/learn/microsoft-market-research-and-competitive-analysis/
+
+AI for UX Research: Using AI Responsibly for Faster + Deeper Insights
+UXR Institute · May 2026
+
+How I approach research
+
+I start by understanding the context and defining what the study needs
+to answer. That question guides my choice of methods. With Product,
+I review the plan and use available data to establish a baseline and
+estimate a proposal's potential impact.
+
+Explore my approach and methods.
+
+Teaching and mentorship
+
+At Universidad ICESI, I help graduate students use quantitative methods
+to make product recommendations. In their final assignment, they
+combine usability-test results with fictional business metrics and
+explain the limits of their conclusions.
+
+I've also mentored researchers at Walmart and Sperientia on study
+design and communicating findings.
+
+Explore teaching and mentorship.
+
+Selected publications
+
+My academic research examined how people understand interactive
+systems and how technology use relates to perceptions of aging.
+These papers include collaborative work from my undergraduate and
+master's studies.
+
+Effect of technology on aging perception
+Health Informatics Journal, 2018. First published online in 2016.
+A priming experiment and a qualitative study of technology use by
+older adults. The latter used grounded theory to develop a model of
+technology use and perceptions of aging.
+Link: https://journals.sagepub.com/doi/10.1177/1460458216661863
+Read paper.
+
+Mental Models, Performance and Usability of a Complex Interactive
+System: The Case of Twitter
+Mexican International Conference on Computer Science, 2013.
+Research on Twitter users' mental models and task performance,
+from my undergraduate thesis work.
+Link: https://www.computer.org/csdl/proceedings/2013/enc/12OmNxbW4PJ
+View proceedings.
+
+weRemember: letting AD patients to enjoy their home and their families
+CHI 2012 Student Design Competition.
+A team project exploring how to support older adults living with
+Alzheimer's disease at home and their communication with family.
+Link: https://sail.usc.edu/~victorrm/pdfs/p1255-gomez.pdf
+Read paper.
+
+Research recognition
+First place, XIX EX ITAM Research Award, Computer Engineering, 2013.
+Awarded for my undergraduate thesis on users' mental models and
+performance with complex interactive systems.
+Source: https://www.itam.mx/es/premio-de-investigacion-ex-itam-0
+
+Let's talk about a role on your team.
+
+If you're hiring for a full-time UX role, tell me about the team
+and what you're looking for.
+
+I'm also open to freelance UX research projects and teaching
+opportunities, including online courses and workshops.
+
+Get in touch.
+m.a.rodrigo.juarez@gmail.com
+
+- View CV.
+- LinkedIn: https://www.linkedin.com/in/marodrigojuarez/
+
+======================================================================
+PAGE 2 — CASE STUDY — ONDEMAND
+======================================================================
+
+Order operations at Bodega Aurrera and Supercenter
+
+At a glance
+My role: Research lead, with fieldwork, synthesis and process mapping.
+Scope: Eight stores across two Walmart store formats.
+Output: Process maps and recommendations for standardization and migration.
+
+Context
+Walmart operates three store formats in Mexico: Supercenter/Express,
+Bodega Aurrera, and Sam's Club. Each follows its own operating processes.
+
+Supercenter/Express and Sam's Club used Walmart's native ecosystem
+to manage orders. Bodega Aurrera relied on Instaleap, a licensed platform.
+Maintaining different operating models was costly and complex. The VP
+of Product wanted a common model and planned to migrate Bodega Aurrera
+to native tools to stop paying for the Instaleap license. We needed to
+understand store operations and identify capabilities to carry into
+the native app.
+
+The brief also included a cost question: why did Flota Local,
+Walmart's directly employed fleet, have a higher reported cost per
+package than third-party providers paid per delivered order?
+
+Our first phase covered Bodega Aurrera and Supercenter. Sam's Club was
+planned for a later phase, with dates still to be defined.
+
+My contribution
+I defined the research plan and reviewed the discussion guides.
+I joined field visits and interviews, then led the synthesis.
+I mapped the current processes (AS-IS) for Bodega Aurrera and Supercenter
+and presented our recommendations to the Product VP and Omni Supply lead.
+
+Research approach
+Working with Product, we selected eight stores across Bodega Aurrera
+and Supercenter: six in Mexico City and two in Ensenada. We aimed to
+include stores with high, medium, and low OnDemand activity across
+both formats.
+
+Before the visits, we met with central Operations teams to understand
+the process and identify roles to speak with. That map expanded during
+fieldwork as staff described who else handled an order. We followed
+those connections; medication orders, for example, could lead us to
+the person responsible for the pharmacy.
+
+What we found
+
+1. Operations
+
+Each Bodega Aurrera order required a code to be scanned at checkout
+to register payment before the asset protection review. Supercenter
+orders no longer went through checkout.
+
+Other gaps left staff to work out their own procedures. Drivers
+sometimes handled payments or refunds without clear guidance on
+returns. At Supercenter, staff used Google Maps to build routes
+manually when the platform failed to group nearby deliveries.
+Large-item delivery depended on local carrier arrangements, so
+delivery windows also varied between individual stores.
+
+2. App capabilities
+
+Instaleap kept communication about substitutions and order changes
+within the platform. At Supercenter, those conversations happened
+outside Walmart's ecosystem. We recommended integrating chat into
+the native app so customers and delivery workers would have a record
+of their decisions if questions or disputes arose.
+
+3. Delivery windows and fleet utilization
+
+Walmart wanted one-hour delivery windows. Colleagues who analyzed
+delivery economics estimated that a viable trip needed roughly 5–7
+orders, depending on the store. High-demand stores could reach that
+volume within each window. At lower-demand stores, Flota Local had
+idle time and made trips with too few orders. This helped explain
+the reported cost gap.
+
+Some stores worked around this by calling customers to ask whether
+they could accept an earlier or later delivery. For example, two orders
+booked for 9–10 a.m. and three for 10–11 a.m. could become one five-order
+trip if the earlier customers agreed to receive their orders later.
+
+Recommendations
+We recommended reviewing the delivery model in areas with lower demand.
+One option was to extend delivery windows to two hours so more orders
+could be grouped per trip. Another was to assess using only third-party
+providers, with payment per delivered order.
+
+Product said it would take these options to the VPs of Operations.
+
+Outcomes and scope
+The AS-IS maps documented how each format operated. They were intended
+to serve as the basis for operational standardization.
+
+Migration to the native ecosystem started after I left Walmart.
+It removed the checkout step we had documented. Operations later
+reported that orders were fulfilled and delivered 30% faster.
+
+I have since seen two-hour delivery windows offered in my own area,
+where demand is low.
+
+======================================================================
+PAGE 3 — CASE STUDY — EDTECH
+======================================================================
+
+Learning and play in an educational platform
+
+At a glance
+My role: UX Researcher, then Research Co-Lead.
+Scope: Several studies for one education platform.
+Outcome: The client implemented gamification recommendations.
+
+Context
+At Sperientia, I worked on several studies for an online education
+platform aimed at students up to high school level,
+as well as parents and teachers. It offered homework answers and
+explanations to help students understand the material and reinforce
+topics covered at school.
+
+Our research with students explored how to balance play and learning
+across different school grades and motivations.
+
+My contribution as Research Co-Lead
+As Research Co-Lead, I coordinated the researchers' work and reviewed
+the team's deliverables. I helped the team resolve methodological
+questions. I also participated in defining research initiatives and
+managing the client relationship.
+
+Understanding students' experiences
+We used Jobs to Be Done (JTBD) personas from an earlier study to
+guide recruitment. The client selected the profile they wanted to
+focus on. To find participants who matched it, our screening questions
+explored motivations for using the platform, including competition in
+games and interest in learning.
+
+I interviewed students about their needs and motivations around play
+and learning. I also ran usability tests to examine how they navigated
+the platform and understood its activities.
+
+What the findings suggested
+Among the students we studied, play was especially important for
+capturing younger children's attention. Older students recognized
+the platform's educational value.
+
+This suggested that the balance should change by school grade:
+games for younger students needed to lead with play, while those
+for older students could put learning at the center.
+
+Prioritizing needs with JTBD and ODI
+In a separate study, I co-led JTBD research and contributed to an
+Outcome-Driven Innovation (ODI) survey. I worked on sampling and
+questionnaire design, then participated in the statistical analysis
+and communication of the results.
+
+We plotted needs by importance and satisfaction using an ODI
+opportunity landscape. Opportunity Scores helped us prioritize needs
+that were important to participants but poorly satisfied.
+
+The quantitative study involved 254 participants and identified
+10 unmet needs as product opportunities.
+
+Simplifying recruitment screeners
+I used factor analysis to help reduce the number of factors assessed
+for participant classification from 17 to 11. This meant fewer
+questions in the recruitment screeners. We didn't validate the effect
+on participant classification.
+
+What happened next
+The client implemented recommendations from the gamification study.
+Our relationship with the client ended, and I didn't have access to
+metrics after implementation.
+
+======================================================================
+PAGE 4 — CASE STUDY — CHANNEL MANAGER
+======================================================================
+
+Expanding hotel distribution at City Express
+
+At a glance
+My role: Development, followed by project and product leadership.
+Measurements: 75% less time updating rates and inventory;
+90% fewer steps to retry failed reservations.
+
+Context
+The Channel Manager connected hotel systems with online travel
+agencies (OTAs) to synchronize inventory, rates and reservations.
+During my nearly five years at City Express, it consistently ranked
+among the company's top two sources of reservations.
+
+Before integration, hotel and call center staff accessed each agency's
+extranet to make updates and retrieve bookings, which they then
+processed manually in the property management system (PMS).
+
+Engineering contribution
+Two OTA integrations were already in place when I joined the project.
+I developed integrations with four additional agencies using C#,
+SQL and APIs.
+
+I also handled the technical side of PCI recertification for our
+Booking.com integration. This allowed us to process the full range
+of Booking.com reservations and receive guests' credit card details
+for prepaid bookings.
+
+Architecture and product
+Initially, each agency required a largely separate integration, with
+few shared components. Later, as Commercial Products Manager, I led
+an architecture redesign with the internal IT team and worked directly
+on the technical design.
+
+We separated agency-specific business rules, such as special rates
+and exceptions, from the data mappings required by the PMS API.
+We could reuse components across agencies that followed the same
+rules, which shortened development time.
+
+The new structure also supported Sabre, a global distribution system
+(GDS), and hourly bookings. We kept their business rules separate
+from OTA processing.
+
+Using our internal databases, we compared annual booking volumes before
+and after introducing GDS distribution and hourly bookings. The Channel
+Manager processed 38% more reservations in the period with those models.
+
+New opportunities for agency agreements
+Through the GDS, we could process bookings from smaller agencies
+without direct agreements with City Express. My team and I noticed
+those agencies' details while reviewing incoming bookings.
+
+The Channel Manager already showed booking volume by OTA, so we
+proposed a similar view for smaller agencies. I reviewed the idea
+with a developer on my team, whose feedback on technical feasibility
+helped us prepare a short proposal.
+
+We built the view so the negotiated rates team could identify agencies
+to approach for potential agreements based on their booking volume.
+
+Operational results
+After a developer on my team added further OTA integrations, I measured
+manual rate and inventory update times across six OTAs and compared
+them with the same task through the Channel Manager interface.
+The Channel Manager workflow took approximately 75% less time
+in that comparison.
+
+I also developed an error-recovery module that let staff retry failed
+reservations with one click after correcting the underlying issue.
+My comparison showed a 90% reduction in the steps required.
+
+======================================================================
+PAGE 5 — CASE STUDY — ONBOARDING
+======================================================================
+
+Delivery driver onboarding in Mexico
+
+At a glance
+My role: Research lead and benchmark contributor.
+Research: Three-competitor benchmark and documentation review.
+Decision: Two-phase onboarding approved by Product in Mexico.
+
+The starting point
+At Walmart, the US Design team shared a proposed onboarding flow
+developed with Product and Legal in Mexico to address local legal
+and tax requirements.
+
+Our internal walkthrough raised concerns about the effort needed
+to complete registration. Drivers had to provide extensive information
+and upload several documents. These requirements served legal and
+tax obligations, so we couldn't simply remove them.
+
+My contribution
+I led the team and proposed the competitive benchmark. I also reviewed
+one of the three competitors, while the rest of my team covered the
+other two. We analyzed the findings together and developed the
+two-phase proposal and presentation deck. I coordinated the
+presentation to Product in Mexico.
+
+What the benchmark showed
+Product provided the competitor list: Uber Eats, Rappi and DiDi.
+We compared their onboarding flows and reviewed help sections and
+documentation. Most of the services we examined split registration
+into two phases:
+
+- First: personal information and identity documents, such as a Mexican
+  voter ID (INE) or passport, plus a driver's license for cars and motorcycles.
+- Second: banking information and documents, proof of address,
+  insurance documentation, and electronic signature (e.firma) files.
+
+We considered the first group of documents more likely to be readily
+available.
+
+We also found competitors that allowed 30 days to complete the
+second phase of registration.
+
+What we proposed
+Based on the benchmark and help material, we proposed a two-part
+onboarding flow. Drivers would submit the required information and
+documents in stages, rather than completing everything at the outset.
+
+We also proposed differentiating access to orders: smaller orders
+during the initial stage, with access to larger orders and higher
+potential earnings after completing registration.
+
+The proposal also had to account for Walmart's existing tax-filing
+conditions. Drivers would file their own taxes until completing
+registration. Walmart would then handle the filings, using the
+e.firma information requested in the second phase.
+
+What happened next
+Product in Mexico approved the proposal and agreed to start
+implementation in late 2026. I left Walmart before the planned start,
+so I can't confirm whether implementation began.
+
+======================================================================
+PAGE 6 — BRIEF STUDY — POST-PURCHASE COMMUNICATIONS
+======================================================================
+
+Evaluating post-purchase emails
+
+Company: Walmart.
+Method: Content usability testing.
+
+My contribution
+I oversaw the study and reviewed the research plans, findings, and
+deliverables. I also coordinated the stakeholder readout.
+
+The evaluation
+The research team asked participants to read an email and explain what
+they thought it was trying to communicate. Participants then rated its
+clarity and usefulness on a scale.
+
+The average clarity rating was 93/100, based on participants' ratings
+converted to a 100-point scale.
+
+The decision
+Participants' usefulness ratings informed the team's recommendations.
+The team also identified emails that could be combined. Product and CRM
+implemented the simplification, reducing the number of potential emails
+in the post-purchase journey from 37 to 20.
+
+======================================================================
+PAGE 7 — BRIEF STUDY — E-COMMERCE NAVIGATION
+======================================================================
+
+Evaluating e-commerce navigation
+
+Company: Walmart.
+Method: Randomized A/B usability study.
+
+Context
+As part of an e-commerce platform migration, some extended-catalog
+products were grouped with general merchandise. An earlier study had
+informed a store-inspired navigation proposal.
+
+My contribution
+As research lead, I reviewed the study plans, findings, and deliverables.
+I also coordinated the presentation to stakeholders.
+
+The study
+The team compared the proposal with the navigation in production.
+Each participant evaluated one version. Tasks included finding
+products, completing a purchase, and locating information.
+
+Findings and outcome
+At least 80% of participants using the proposed navigation found
+products in less time than the average for the group using the
+navigation in production. Within this subset, the average improvement
+relative to that reference was approximately 30%.
+
+The proposed design was released to production.
+
+======================================================================
+PAGE 8 — TEACHING & MENTORSHIP
+======================================================================
+
+Teaching UX research and product evaluation
+
+My goal at Universidad ICESI is to help graduate students understand
+and apply quantitative evaluation methods to inform product decisions.
+
+Graduate teaching — Universidad ICESI
+Course: Métodos de Evaluación Para Productos Digitales
+Program: Maestría en Creación de Experiencias Digitales UX
+
+Across five academic terms, from 2024-1 through 2026-1, I taught
+87 graduate students.
+Teaching evaluations for this period:
+Instructor rating: 6.6/7. Course rating: 6.5/7.
+
+I've developed course content on analytics and experimentation,
+including how to choose metrics and interpret results.
+
+I've also advised graduate theses. This included helping students
+frame research questions and choose methods, then reviewing their
+analysis and interpretation.
+
+How I structure learning
+My course plans use the sequence:
+Question → Evidence needed → Method.
+
+The course addresses what a method can establish and where its
+limitations lie. It includes discussions of causality and validity.
+
+In one assignment, students work with data from usability tests
+comparing Linio and Amazon. I also provide fictional business metrics,
+including checkout conversion and support contacts about payment options.
+
+Students run hypothesis tests and assess statistical significance.
+They then interpret those results alongside the business metrics
+and recommend product changes.
+
+One criterion in my rubric assesses how well students connect the
+statistical results with product metrics to support their recommendation.
+It also considers whether they acknowledge the limits of the evidence
+and propose relevant metrics to evaluate the outcome of their decision.
+
+Mentorship in professional teams
+At Walmart, I ran an effective communication workshop to help the team
+present research findings. I also reviewed research protocols.
+
+At Walmart and Sperientia, I introduced a structure for findings decks:
+start with an insight explaining what we observed and why it mattered
+to the business, then give the reasoning and evidence, followed by a
+recommendation and its priority. In one Walmart review, I suggested
+this structure to a researcher whose slides contained too much information.
+
+In a research plan review, I highlighted a limitation of recruiting
+through UserTesting: panel members had already registered and opted
+into research through a digital platform. I was concerned that people
+less familiar with those tools in Mexico could be underrepresented.
+I recommended stating this limitation in the plan so stakeholders
+could consider it when interpreting the findings.
+
+At Sperientia, I helped researchers weigh the strengths and limitations
+of evaluation methods and prepare for participant interviews.
+
+I also supported them as they wrote reports, with attention to the
+standards of academic writing. We reviewed references and formatting,
+as well as which results to include and how to present them clearly.
+
+Teaching opportunities
+I'd like to teach a full UX research course, including online formats,
+covering qualitative and quantitative methods. I'm also interested in
+leading workshops on study design and communicating research findings.
+
+Discuss a course or workshop.
+
+======================================================================
+PAGE 9 — APPROACH & METHODS
+======================================================================
+
+How I approach research
+
+I want the people who will use the findings to help shape the study. I
+start by asking what they think is happening, what they expect to learn
+and which decision depends on the answer.
+
+I ask what metrics the team already tracks. Those numbers help us
+understand the scale of the problem and estimate what a proposed change
+could be worth.
+
+1. Understand the context
+I review what has already been tried and where gaps remain, checking
+how previous findings apply to our context.
+
+2. Define the research question
+I use that context to refine the problem and decide what the study
+needs to answer.
+
+3. Choose the research approach
+I choose methods and recruitment options based on the question,
+weighing their strengths and limitations against the resources
+available.
+
+4. Review the plan with Product
+Before fieldwork, I walk Product through who we plan to recruit, why I
+chose the method and what it can tell us. I ask where they see gaps and
+use their feedback to revise the plan. By the time we start, we agree on
+the question and know what the evidence can reasonably answer.
+
+5. Conduct the research
+We recruit participants and collect the data, then analyze it against
+the research question.
+
+6. Prepare and share the findings
+We prepare a master report or deck, then tailor the presentation
+to each audience.
+
+Example: localization at Walmart
+At Walmart, Product asked us to validate a US delivery app before
+its release in Mexico. I proposed localizing the app and coordinated
+field visits to understand local operations. Visits and interviews
+showed that the app didn't record customer acceptance of substitutions.
+Our team proposed adding a way to retain that evidence.
+
+Toolbox
+
+Methods I've used
+
+Understanding needs and context
+I've used field observations and contextual interviews at Walmart.
+At Sperientia, I co-led EdTech research using Jobs to Be Done interviews.
+
+Evaluating experiences
+At Sperientia, I tested payment flows using task performance and
+System Usability Scale (SUS) scores. I also conducted a heuristic
+evaluation of a banking journey. My work at Walmart included remote
+usability tests and tree testing for navigation, as well as leading
+content evaluations.
+
+Identifying opportunities
+In an EdTech study, we used an Outcome-Driven Innovation survey
+and Opportunity Scores to identify and prioritize unmet needs.
+
+Analyzing evidence
+I've used grounded theory and hypothesis testing in academic research.
+In EdTech, I used factor analysis to help shorten recruitment screeners.
+
+Tools I've used
+
+Studies and surveys
+UserTesting for remote usability tests and tree testing;
+SurveyMonkey for large-scale surveys.
+
+Analysis and dashboards
+SPSS for statistical analysis; Excel for hypothesis testing in my
+teaching at Universidad ICESI; Tableau for dashboards.
+
+AI-assisted analysis
+I've used Beehive AI to analyze surveys. I also designed an interview
+analysis workflow using ChatGPT with manual coding and validation.
+
+Workshops
+Miro, Mural and FigJam for workshops and feedback sessions.

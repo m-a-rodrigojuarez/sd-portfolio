@@ -1,0 +1,153 @@
+PORTFOLIO — DESIGN REFERENCES
+Version 0.1 | November 27, 2026
+Status: reference review and design proposal, not an approved visual design.
+Content baseline: contenido-portafolio.txt, version 0.114.
+
+======================================================================
+1. PURPOSE AND CONFIRMED PREFERENCES
+======================================================================
+
+Primary audience: recruiters and hiring teams evaluating Rodrigo Juárez
+for full-time UX roles. Freelance research and teaching opportunities,
+including online courses, are secondary.
+
+The author specifically liked Alexandra Nguyen Walters' interactive
+resume. He subsequently supplied Aakriti Chugh, Paige Nuzzolillo,
+Mia Eltiste and Katie McCurdy as additional references. Specific visual
+preferences within these four references have not yet been stated.
+The observations and recommendations below are editorial judgments;
+they are not attributed to the author as approved decisions.
+
+This file supplements the content master. It does not replace the
+approved factual distinctions in the cases or change public copy.
+
+======================================================================
+2. REFERENCE REVIEW
+======================================================================
+
+AAKRITI CHUGH — CASE STRUCTURE
+https://www.aakriti-chugh.in/asset-mapping
+
+Observed: a case with a side navigation, a clear section about how
+research changed the project direction, and visual explanations
+alongside the narrative. Role and scope information appears near
+the opening account of that change.
+
+Adapt: give readers an early summary of the question, Rodrigo's role
+and the decision or outcome. Use section links in longer cases.
+Explain how evidence affected the proposed direction.
+
+Challenge: a phase-by-phase account can become a long process report.
+Organize Rodrigo's cases around the decisions the research informed;
+do not force every project into the same design-and-build sequence.
+
+MIA ELTISTE — INTRODUCTION AND TONE
+https://www.heymia.co/
+
+Observed: a large personal photograph beside a short professional
+introduction, ample white space, and visible routes to work and resume.
+The site also includes a longer statement of research philosophy.
+
+Adapt: a welcoming introduction with a clear professional identity
+and direct access to selected work and the CV.
+
+Challenge: Rodrigo's own cases should carry the evidence for his
+approach. Keep the Home introduction brief and let the personal About
+provide warmth without adding an extensive philosophy section.
+
+PAIGE NUZZOLILLO — PERSONALITY AND WORK IN CONTEXT
+https://www.paigenuzzolillo.com/
+
+Observed: a large photograph of the researcher working at a journey
+map, visible Resume access, and a page spanning UX work, services,
+creative interests and testimonials.
+
+Adapt: where Rodrigo has a suitable photograph, show him doing the
+work or teaching. Retain a human voice and the personal About closing.
+
+Challenge: the breadth of services and personal material would compete
+with Rodrigo's primary recruiting goal if given the same prominence.
+Keep work and career evidence ahead of secondary opportunities.
+
+KATIE MCCURDY — CHARACTER AND EXPLANATORY VISUALS
+https://www.katiemccurdy.com/
+
+Observed: a prominent blue introduction, early project previews in
+a carousel, and illustrated explanations of how she works. Professional
+and personal material use a recognizable, conversational voice.
+
+Adapt: give the portfolio a consistent visual character and use
+diagrams to clarify complex work, especially the operational cases.
+
+Challenge: Rodrigo's four main cases should remain directly visible
+in a grid or list. A carousel would add a navigation step to discover
+work that should be easy to compare. Use a focused professional title.
+
+ALEXANDRA NGUYEN WALTERS — RESUME
+https://www.alexandramnguyen.com/resume
+
+Observed in the earlier review: a visual career timeline, links from
+experience to projects, and tabs for methods, tools and artifacts.
+
+Adapt: a dedicated Resume page connecting career stages to evidence.
+Keep company, role and dates visible; offer additional detail on demand.
+Group promotions under the same company. Show teaching as concurrent
+work where the dates overlap. Retain a clear PDF download.
+
+Challenge: avoid a dense reproduction of the CV plus all case text.
+Interaction should help exploration without concealing basic career
+information. This remains a proposed addition to the architecture.
+
+======================================================================
+3. RECOMMENDED DIRECTION — PROPOSAL
+======================================================================
+
+An editorial presentation with a warm, personal tone. The first view
+should make the professional focus clear and lead into the work.
+The page should be easy to scan before a reader chooses to go deeper.
+
+Visual starting point
+- A light background, dark body text and a restrained accent color.
+  Exact colors and typefaces remain design choices to explore.
+- Clear headings, comfortable text widths and enough space between
+  sections to distinguish the main ideas.
+- Photography, when suitable images are available, can support the
+  personal introduction or teaching. It is not required to begin layout.
+- Use diagrams where they explain a finding or decision. A conceptual
+  reconstruction must be labeled and must not imply access to original
+  confidential screens or study data.
+
+Home
+- Name and professional title, followed by a short positioning line.
+- Direct access to selected work and the CV/Resume.
+- Four visible case previews, each identifying the problem and Rodrigo's
+  contribution. Keep the two shorter studies secondary to these cases.
+- Personal About, brief Approach and Teaching sections, publications
+  and contact, following the full-time recruiting priority in v0.114.
+- Freelance and online teaching remain secondary contact options.
+
+Case pages
+- Start with the question or decision, personal contribution and a
+  concise outcome or status. Approval is not the same as implementation.
+- Provide navigation for longer cases and a readable continuous story.
+- Connect findings to recommendations and decisions. Use only the
+  evidence and metrics already reconciled in the content master.
+- Add supporting visuals selectively; a project does not need a
+  product mockup to demonstrate research judgment.
+
+Resume
+- Career overview with details available by company or role.
+- Case links within relevant experience, plus the downloadable CV.
+- Keep role titles and dates available without expanding every entry.
+- Support keyboard and touch interaction; avoid hover-only details.
+- Avoid duplicating the full methods inventory from Approach.
+
+Headline proposed in the previous conversation, not yet incorporated
+into the public content files:
+I use research to help teams make product decisions and shape strategy
+around people's needs.
+
+Next design artifact
+A first composition of Home and Resume, followed by a representative
+case page. Use the same visual system across them. Specific aesthetic
+preferences from the author can refine this proposal before building.
