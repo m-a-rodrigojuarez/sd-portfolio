@@ -1,1 +1,18 @@
-.DS_Store
+# Only publish the static site and its downloadable CV.
+*
+!/.gitignore
+!/*.html
+!/css/
+!/css/*.css
+!/assets/
+!/assets/photos/
+!/assets/photos/*.jpg
+!/assets/logos/
+!/assets/logos/*.jpg
+!/assets/logos/*.png
+!/assets/illustrations/
+!/assets/illustrations/*.jpg
+!/assets/illustrations/*.png
+!/assets/illustrations/*.svg
+!/assets/cv/
+!/assets/cv/Rodrigo-Juarez-CV.pdf
