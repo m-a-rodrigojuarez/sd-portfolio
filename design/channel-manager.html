@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expanding hotel distribution at City Express · Rodrigo Juárez</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="index.html" class="brand">Rodrigo Juárez<span>.</span></a>
+<nav class="site-nav" aria-label="Main navigation"><a href="index.html#work" >Work</a>
+<a href="cv.html" >CV</a>
+<a href="about.html" >About</a>
+<a href="teaching.html" >Teaching</a>
+<a href="index.html#contact" >Contact</a></nav></div></header>
+<main id="main" data-case="channel-manager">
+<div class="wrap intro case-intro"><a href="index.html#work" class="back">Back to selected work</a><p class="eyebrow">City Express · Engineering and product</p><h1>Hotel Channel Manager</h1><p class="lead">I built four agency integrations, then led the redesign.</p></div><div class="wrap read-layout"><nav class="contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#at-a-glance" >At a glance</a></li><li><a href="#context" >Context</a></li><li><a href="#architecture-and-product">Product management</a></li><li><a href="#engineering-contribution">Engineering</a></li></ul></nav><div class="copy"><h2 id="at-a-glance">At a glance</h2>
+<dl><div><dt>My role</dt><dd>Development, followed by project and product leadership.</dd></div><div><dt>Measurements</dt><dd>75% less time updating rates and inventory; 90% fewer steps to retry failed reservations.</dd></div></dl>
+<h2 id="context">Context</h2>
+<p>The Channel Manager connected hotel systems with online travel agencies (OTAs) to synchronize inventory, rates and reservations. During my nearly five years at City Express, it consistently ranked among the company&#x27;s top two sources of reservations.</p>
+<p>Before integration, hotel and call center staff accessed each agency&#x27;s extranet to make updates and retrieve bookings, which they then processed manually in the property management system (PMS).</p>
+<section aria-labelledby="architecture-and-product">
+<h2 id="architecture-and-product">Product management</h2>
+<h3>My role</h3>
+<p>As Commercial Products Manager, I led the redesign with our internal IT team and worked on the technical design. We wanted to add new booking models without rebuilding the hotel-system integration for each one.</p>
+<h3>What we changed</h3>
+<p>Each agency integration had its own logic for sending data to the PMS. We separated channel rules, such as special rates and exceptions, from the mappings required by the PMS API. Agencies with similar rules could now reuse components, shortening development time.</p>
+<figure class="channel-diagram">
+  <figcaption>How bookings reached the hotel system</figcaption>
+  <img src="illustrations/channel-shared-components.jpg" width="1536" height="1024" alt="Before, each online travel agency had its own PMS logic. After the redesign, OTA, global distribution and hourly booking rules fed a common mapping layer connected to the same PMS.">
+  <a href="illustrations/channel-architecture.svg">View the detailed architecture diagram</a>
+</figure>
+<h3 id="new-opportunities-for-agency-agreements">What we delivered</h3>
+<p>The redesigned Channel Manager supported hourly bookings and Sabre, a global distribution system (GDS). Through Sabre, smaller agencies could book rooms without a direct agreement with City Express.</p>
+<p>My team and I noticed those agencies’ details in incoming reservations. A developer on my team helped assess feasibility, and we proposed and built a view of bookings per agency. The negotiated rates team could use it to identify agencies worth approaching for an agreement.</p>
+<p>Our booking records showed that the Channel Manager processed 38% more reservations in the year with GDS and hourly bookings than in the comparison year before their introduction.</p>
+</section>
+<section aria-labelledby="engineering-contribution">
+<h2 id="engineering-contribution">Engineering</h2>
+<h3>My role</h3>
+<p>I joined as a Back-end Developer when two OTA integrations were live. I built the next four using C#, SQL and APIs. Later, as Project Leader, I handled the technical side of PCI recertification for Booking.com so City Express could continue processing prepaid bookings that required guest card details.</p>
+<h3>What I built</h3>
+<p>The integrations let hotel and call center staff update rates and inventory across agencies and receive reservations through the Channel Manager. I also built an error-recovery module. Once staff corrected the underlying issue, they could retry a failed reservation with one click.</p>
+<h3 id="operational-results">What I measured</h3>
+<p>After a developer on my team added further integrations, I timed rate and inventory updates across six OTAs. Using the Channel Manager took about <strong>75% less time</strong> than making the same updates in the agencies’ extranets.</p>
+<p>For reservation recovery, I counted the steps staff needed to reprocess a failed booking. The new workflow took <strong>90% fewer steps</strong>.</p>
+</section>
+<p class="next"><a href="index.html#work" >All selected work</a> · <a href="driver-onboarding.html" >Delivery driver onboarding</a></p></div></div>
+</main>
+<footer><div class="wrap footer-inner"><span>Rodrigo Juárez · UX Research</span>
+<a href="index.html#work" >Selected work</a> <a href="mailto:m.a.rodrigo.juarez@gmail.com" >Email Rodrigo</a> <a href="https://www.linkedin.com/in/marodrigojuarez/" >LinkedIn</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" role="img" aria-labelledby="title desc">
+  <title id="title">Channel Manager architecture before and after the redesign</title>
+  <desc id="desc">Separate agency integrations originally repeated PMS logic. The redesign grouped business rules by booking model and mapped each model to the PMS API in a common layer.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8z" fill="#40736e"/></marker></defs>
+  <rect width="520" height="480" fill="#edf5f3"/>
+  <g font-family="Arial, sans-serif" fill="#163e3a">
+    <text x="4" y="24" font-size="21" text-anchor="start" font-weight="600">Before · One integration per agency</text>
+    <rect x="6" y="40" width="112" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="62.0" y="62" text-anchor="middle" font-size="16" fill="#163e3a">OTA 1</text>
+    <path d="M118 57h33" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="154" y="40" width="166" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="237.0" y="62" text-anchor="middle" font-size="16" fill="#163e3a">PMS logic for OTA 1</text>
+    <path d="M320 57h46" fill="none" stroke="#40736e" stroke-width="2"/>
+    <rect x="6" y="83" width="112" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="62.0" y="105" text-anchor="middle" font-size="16" fill="#163e3a">OTA 2</text>
+    <path d="M118 100h33" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="154" y="83" width="166" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="237.0" y="105" text-anchor="middle" font-size="16" fill="#163e3a">PMS logic for OTA 2</text>
+    <path d="M320 100h46" fill="none" stroke="#40736e" stroke-width="2"/>
+    <rect x="6" y="126" width="112" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="62.0" y="148" text-anchor="middle" font-size="16" fill="#163e3a">OTA 3</text>
+    <path d="M118 143h33" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="154" y="126" width="166" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="237.0" y="148" text-anchor="middle" font-size="16" fill="#163e3a">PMS logic for OTA 3</text>
+    <path d="M320 143h46" fill="none" stroke="#40736e" stroke-width="2"/>
+    <rect x="6" y="169" width="112" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="62.0" y="191" text-anchor="middle" font-size="16" fill="#163e3a">OTA 4</text>
+    <path d="M118 186h33" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="154" y="169" width="166" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="237.0" y="191" text-anchor="middle" font-size="16" fill="#163e3a">PMS logic for OTA 4</text>
+    <path d="M320 186h46" fill="none" stroke="#40736e" stroke-width="2"/>
+    <path d="M366 57V186 M366 121h28" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="397" y="104" width="115" height="34" rx="5" fill="#225953" stroke="#92b4af"/>
+    <text x="454.5" y="126" text-anchor="middle" font-size="16" fill="#fff">Hotel PMS</text>
+    <path d="M4 225H516" fill="none" stroke="#40736e" stroke-width="2"/>
+    <text x="4" y="264" font-size="21" text-anchor="start" font-weight="600">After · Reusable rules by booking model</text>
+    <text x="8" y="300" font-size="17" text-anchor="start" font-weight="600">Business rules</text>
+    <text x="181" y="300" font-size="17" text-anchor="start" font-weight="600">Common PMS layer</text>
+    <rect x="171" y="310" width="167" height="150" fill="#d6e7e3" rx="6"/>
+    <rect x="6" y="320" width="132" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="72.0" y="342" text-anchor="middle" font-size="16" fill="#163e3a">OTA</text>
+    <path d="M138 337h38" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="180" y="320" width="149" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="254.5" y="342" text-anchor="middle" font-size="16" fill="#163e3a">OTA mapping</text>
+    <path d="M329 337h37" fill="none" stroke="#40736e" stroke-width="2"/>
+    <rect x="6" y="368" width="132" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="72.0" y="390" text-anchor="middle" font-size="16" fill="#163e3a">GDS</text>
+    <path d="M138 385h38" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="180" y="368" width="149" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="254.5" y="390" text-anchor="middle" font-size="16" fill="#163e3a">GDS mapping</text>
+    <path d="M329 385h37" fill="none" stroke="#40736e" stroke-width="2"/>
+    <rect x="6" y="416" width="132" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="72.0" y="438" text-anchor="middle" font-size="16" fill="#163e3a">Hourly booking</text>
+    <path d="M138 433h38" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="180" y="416" width="149" height="34" rx="5" fill="#fff" stroke="#92b4af"/>
+    <text x="254.5" y="438" text-anchor="middle" font-size="16" fill="#163e3a">Hourly mapping</text>
+    <path d="M329 433h37" fill="none" stroke="#40736e" stroke-width="2"/>
+    <path d="M366 337v96 M366 385h28" fill="none" stroke="#40736e" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="397" y="368" width="115" height="34" rx="5" fill="#225953" stroke="#92b4af"/>
+    <text x="454.5" y="390" text-anchor="middle" font-size="16" fill="#fff">Hotel PMS</text>
+  </g>
+</svg>

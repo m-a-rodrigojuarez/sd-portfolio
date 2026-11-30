@@ -1,0 +1,40 @@
+.resume-intro,
+.employer {
+  display: grid;
+  align-items: start;
+  column-gap: clamp(40px, 7vw, 100px);
+}
+.resume-intro {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  padding-block: clamp(40px, 6vw, 80px);
+}
+.resume-identity .lead { max-width: 35ch; margin: 18px 0 26px; }
+.resume-profile { border-left: 1px solid var(--line); padding-left: clamp(22px, 3vw, 44px); }
+.resume-profile section + section { margin-top: 22px; }
+.resume-profile h2 { color: var(--navy); font-size: 20px; font-weight: 600; }
+.resume-profile p { font-size: 16px; line-height: 1.5; margin: 0; }
+.resume-profile p + p { margin-top: 8px; }
+.resume-experience { border-top: 2px solid var(--navy); padding-block: 32px 56px; }
+.resume-index { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 16px 0 24px; font-size: 15px; }
+.employer {
+  grid-template-columns: minmax(165px, .42fr) minmax(0, 1fr);
+  border-top: 1px solid var(--line);
+  padding-block: clamp(28px, 4vw, 50px);
+}
+.employer-identity { position: sticky; top: 24px; }
+.employer-identity h3 { font-size: 24px; margin-top: 14px; }
+.employer-roles { max-width: 72ch; }
+.resume-role + .resume-role { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); }
+.resume-role h4 { font-size: clamp(23px, 2.2vw, 31px); margin-bottom: 6px; }
+.resume-role small { font-size: .68em; letter-spacing: normal; }
+.resume-role .role-date { font-size: 15px; color: var(--muted); margin-bottom: 14px; }
+.resume-role ul { padding-left: 1.15em; margin: 0; }
+.resume-role li { padding-left: .25em; }
+.resume-role li + li { margin-top: .65em; }
+.resume-role li::marker { color: var(--navy); }
+@media (max-width: 720px) {
+  .resume-intro, .employer { grid-template-columns: 1fr; row-gap: 24px; }
+  .resume-profile { border-left: 0; border-top: 1px solid var(--line); padding: 22px 0 0; }
+  .employer-identity { position: static; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+  .employer-identity h3 { margin: 0; }
+}
